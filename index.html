@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ridge Bike Rally</title>
+<link rel="stylesheet" href="style.css">
+<script src="game.js" defer></script>
+<main>
+<h1>Ridge Bike Rally</h1>
+<p>Race a 600 m dirt course. Stay on the trail to hold your speed.</p>
+<div class="stats"><div>Distance <strong id="distance">0 m</strong></div><div>Time <strong id="time">0.00 s</strong></div><div>Best <strong id="best">—</strong></div></div>
+<canvas id="course" width="480" height="460" aria-label="Top-down dirt racing course"></canvas>
+<div class="controls">
+<button id="left" aria-label="Steer left">←</button>
+<button id="race">Start race</button>
+<button id="right" aria-label="Steer right">→</button>
+</div>
+<p id="status" role="status">Hold ← / → or A / D to steer. Press P to pause.</p>
+</main>
+</html>
